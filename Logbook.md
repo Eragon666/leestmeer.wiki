@@ -7,5 +7,6 @@
 04/06/2015
 
 1. Created websockets between Python and Node.JS.
-2. Increased sentence detection in the AVI score code.
-3. Created first version of Planning Presentation.
+2. Created a sidebar for the text editor
+3. Increased sentence detection in the AVI score code.
+4. Created first version of Planning Presentation.
