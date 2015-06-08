@@ -16,3 +16,12 @@
 1. Presented Planning Presentation.
 2. Improved syllable detection.
 3. Completed websocket connection between Python and Node.JS. (Bug still exists)
+
+08/06/2015
+
+1. Reorganized backlog en sprints
+2. Meeting with Sander from Leestmeer
+3. Switched from websockets to more specific WAMP implementation (Autobahn)
+4. More robust AVI detecting
+5. Continued with plugin for etherpad
+6. Struggling with strange errors in development enviroment and code
