@@ -1,9 +1,3 @@
-The communication protocol is written in JSON. At this moment it consists of three main objects:
-
-* info: basic info for authentication
-* overall: overall analysis for the text
-* text: content per paragraph and analysis for each paragraph
-
 	{
 		"info": [
 			{
@@ -42,3 +36,10 @@ The communication protocol is written in JSON. At this moment it consists of thr
 			}
 		]
 	}
+
+The communication protocol is written in JSON. At this moment it consists of three main objects:
+
+* info: basic info for authentication
+* overall: overall analysis for the text
+* text: content per paragraph and analysis for each paragraph
+
