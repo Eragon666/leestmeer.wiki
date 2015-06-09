@@ -8,3 +8,4 @@
 * Python 2.7.6 or higher
 * Autobahn (and dependencies)
 * Crossbar.io
+* jsonpickle (pip install jsonpickle) for json encode/decode
