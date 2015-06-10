@@ -25,3 +25,15 @@
 4. More robust AVI detecting
 5. Continued with plugin for etherpad
 6. Struggling with strange errors in development enviroment and code
+
+09/06/2015
+
+1. Development of communication protocol
+2. Implementation of communication protocol
+3. Server side communication protocol implementation
+4. Splitting paragraphs and other simple text statistics like number of words etc.
+
+10/06/2015
+
+1. Client side implementation of communication protocol
+2. Extending plugin, showing information in sidebar
