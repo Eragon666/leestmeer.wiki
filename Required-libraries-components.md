@@ -2,6 +2,7 @@
 * Node.js
 * NPM package manager
 * Autobahn (installed with npm install)
+* Expressjs (installed with npm install)
 * Nodemon (optional, for easy node script running)
 
 **Python**
