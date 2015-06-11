@@ -42,3 +42,7 @@
 
 11/06/2015
 
+1. Started preparation for presentation
+2. Added dropdown for corpus set in editor
+3. Unique identifying of Pad
+4. Parsing of Corpus and sorting into groups
