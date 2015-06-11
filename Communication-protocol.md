@@ -18,6 +18,7 @@
 		"text": [
 			{
 				"paragraph": "Lorem ipsum dolor sit amet",
+                                "paragraphColour": "#123456",
 				"avi-score": "40",
 				"analytics": {
 					"total-words": "5000",
@@ -27,6 +28,7 @@
 			},
 			{
 				"paragraph": "Tweede lorem ipsum paragraaf",
+                                "paragraphColour": "#123456",
 				"avi-score": "50",
 				"analytics": {
 					"total-words": "5455",
