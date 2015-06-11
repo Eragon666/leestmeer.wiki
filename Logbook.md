@@ -37,3 +37,8 @@
 
 1. Client side implementation of communication protocol
 2. Extending plugin, showing information in sidebar
+3. Analysis of corpus given by the product owner
+3. Meeting with product owner to discuss progress and future tasks
+
+11/06/2015
+
