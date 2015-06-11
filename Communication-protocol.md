@@ -2,7 +2,7 @@
 		"info": [
 			{
 				"id": "Connection ID/key",
-				"name": "Etherpad pad name"
+				"corpusSet": "NOS"
 			}
 		],
 		"overall": [
