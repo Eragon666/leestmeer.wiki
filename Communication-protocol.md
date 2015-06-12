@@ -8,10 +8,12 @@
 		"overall": [
 			{
 				"avi-score": "45",
+				"cilt-score": "10",
+				"clib-score": "15",
 				"analytics": {
 					"total-words": "10455",
 					"paragraphs": "2",
-					"average-sentence": "10"
+					"average-sentence": "10",
 				}
 			}	
 		],
