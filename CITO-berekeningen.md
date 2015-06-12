@@ -1,7 +1,7 @@
-GemLpW = Gemiddeld aantal letters per woord
-PercHFW = Percentage Hoog Frequente Woorden
-TTR = Type-Token-Ratio (Aantal verschillende woorden / totaal aantal woorden)
-GemZL = Gemiddelde zinslengte in woorden
+* GemLpW = Gemiddeld aantal letters per woord
+* PercHFW = Percentage Hoog Frequente Woorden
+* TTR = Type-Token-Ratio (Aantal verschillende woorden / totaal aantal woorden)
+* GemZL = Gemiddelde zinslengte in woorden
 
 
 CLIB (Begrijpend lezen) = 
