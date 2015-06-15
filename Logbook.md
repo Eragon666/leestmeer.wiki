@@ -46,3 +46,15 @@
 2. Added dropdown for corpus set in editor
 3. Unique identifying of Pad
 4. Parsing of Corpus and sorting into groups
+
+12/06/2015
+
+1. Presented progress presentation
+2. Code to calculate the added CITO scores
+
+
+15/06/2015
+
+1. Constructed code to create POS tag files for the corpora
+2. Rewrote python file structure for communication with the text editor
+3. 
