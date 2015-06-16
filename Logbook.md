@@ -51,6 +51,8 @@
 
 1. Presented progress presentation
 2. Code to calculate the added CITO scores
+3. Feedback in sidebar editor
+4. Realtime feedback in editor
 
 
 15/06/2015
@@ -58,3 +60,5 @@
 1. Constructed code to create POS tag files for the corpora
 2. Rewrote python file structure for communication with the text editor
 3. Tagged corpora and created N-Gram profiles
+4. Installed NLTK on server 
+5. Started implementing feedback inside pad (coloring etc)
