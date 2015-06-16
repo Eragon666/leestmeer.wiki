@@ -9,4 +9,4 @@ CLIB (Begrijpend lezen) =
 
 
 CILT (Technisch lezen) = 
-105 - (114.49 + 0.28 * PercHFW - 12.33 * GemLpW)
+105 - (114.49 + 0.28 * PercHFW - 12.33 * GemZL)
