@@ -57,4 +57,4 @@
 
 1. Constructed code to create POS tag files for the corpora
 2. Rewrote python file structure for communication with the text editor
-3. 
+3. Tagged corpora and created N-Gram profiles
