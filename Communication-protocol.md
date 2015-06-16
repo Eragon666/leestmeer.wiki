@@ -2,7 +2,8 @@
 		"info": [
 			{
 				"id": "Connection ID/key",
-				"corpusSet": "NOS"
+				"corpusSet": "NOS",
+				"type": "click/realtime"
 			}
 		],
 		"overall": [
