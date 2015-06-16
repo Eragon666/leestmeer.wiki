@@ -62,3 +62,9 @@
 3. Tagged corpora and created N-Gram profiles
 4. Installed NLTK on server 
 5. Started implementing feedback inside pad (coloring etc)
+
+16/06/2015
+
+1. Defining new goals for sprint
+2. Fixing bugs in editor and python code
+3. Coloring inside pad now fully functional
