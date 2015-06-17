@@ -46,3 +46,7 @@ At this moment on the test server, mongoDB is configured with the following acco
 Admin account:
 Username: Matthijs
 Password: Leestmeer
+
+Etherpad database:
+Username: etherpad
+Password: Leestmeer402
