@@ -68,3 +68,8 @@
 1. Defining new goals for sprint
 2. Fixing bugs in editor and python code
 3. Coloring inside pad now fully functional
+
+17/06/2015
+
+1. Tested the installation on a second computer
+2. Changed from DirtyDB to MongoDB for Etherpad
