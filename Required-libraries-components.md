@@ -8,6 +8,7 @@ For our project we used some open-source libraries. We only tried to install it 
 * Autobahn (installed with npm install)
 * Expressjs (installed with npm install)
 * Nodemon (optional, for easy node script running)
+* MongoDB (optional instructions available)
 
 **Python**
 * Python 2.7.6 or higher (preffered python 2.7.*)
@@ -31,3 +32,17 @@ After that we need to install some corpora
 * import nltk
 * nltk.download('alpino')
 * nltk.download('conll2002')
+
+**MongoDB**
+
+For Etherpad we use MongoDB for the production database. 
+
+Please find the appropriate documentation for your linux distribution for installing and configuring of MongoDB. 
+
+To set the correct configuration inside etherpad, please see this blog: [MongoDB for Etherpad](http://blog.nikhilben.com/2013/11/01/etherpad-lite-and-mongo-db/)
+
+At this moment on the test server, mongoDB is configured with the following accounts:
+
+Admin account:
+Username: Matthijs
+Password: Leestmeer
