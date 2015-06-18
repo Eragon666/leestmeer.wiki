@@ -8,13 +8,13 @@
 		],
 		"overall": [
 			{
-				"avi-score": "45",
-				"cilt-score": "10",
-				"clib-score": "15",
+				"aviScore": "45",
+				"ciltScore": "10",
+				"clibScore": "15",
 				"analytics": {
-					"total-words": "10455",
+					"totalWords": "10455",
 					"paragraphs": "2",
-					"average-sentence": "10",
+					"averageSentence": "10",
 				}
 			}	
 		],
@@ -22,20 +22,29 @@
 			{
 				"paragraph": "Lorem ipsum dolor sit amet",
 				"paragraphColour": "#123456",
-				"avi-score": "40",
+				"aviScore": "40",
 				"analytics": {
-					"total-words": "5000",
-					"average-sentence": "8"
+					"totalWords": "5000",
+					"averageSentence": "8"
 				},
+				"highlights": [
+					{
+						"text": "Searchword",
+						"color": "0 t/m 5",
+						"front": "word in front",
+						"behind": "word after",
+						"hint": "hint to display"
+					}				
+				],
 				"changed": "TRUE"
 			},
 			{
 				"paragraph": "Tweede lorem ipsum paragraaf",
 				"paragraphColour": "#123456",
-				"avi-score": "50",
+				"aviScore": "50",
 				"analytics": {
-					"total-words": "5455",
-					"average-sentence": "12"
+					"totalWords": "5455",
+					"averageSentence": "12"
 				},
 				"changed": "FALSE"
 			}
