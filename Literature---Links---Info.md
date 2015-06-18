@@ -1,3 +1,6 @@
+Jaccard similarity coefficient:
+http://infoz.ffzg.hr/INFuture/2011/papers/6-06%20Bosanac,%20Stefanec,%20N-gram%20Overlap%20in%20Automatic%20Detection.pdf
+
 language independent byte n-gram author attribution 
 https://web.cs.dal.ca/~vlado/papers/pacling03.pdf
 
