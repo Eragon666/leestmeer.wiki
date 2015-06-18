@@ -73,3 +73,7 @@
 
 1. Tested the installation on a second computer
 2. Changed from DirtyDB to MongoDB for Etherpad
+
+18/06/2015
+
+1. Text hightlighting in texteditor
