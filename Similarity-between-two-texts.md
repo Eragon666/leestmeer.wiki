@@ -1,0 +1,1 @@
+Handige link: [https://github.com/rockymadden/stringmetric](https://github.com/rockymadden/stringmetric)
