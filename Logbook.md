@@ -73,7 +73,14 @@
 
 1. Tested the installation on a second computer
 2. Changed from DirtyDB to MongoDB for Etherpad
+3. Continued working on POS N-Gram analysis
+3. Started work on the project paper
 
 18/06/2015
 
 1. Text hightlighting in texteditor
+2. Finalization of POS N-Gram analysis
+
+19/06/2015 - 21/06/2015
+
+1. Experimentation with POS N-Gram analysis limitations
