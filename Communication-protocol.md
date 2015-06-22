@@ -18,6 +18,17 @@
 				}
 			}	
 		],
+		"corpus:" [
+			{
+				"avgLetters": "10",
+				"freqCommonWords": "666",
+				"typeTokenFrequency": "44",
+				"avgWords": "12",
+				"aviScore": "10",
+				"clibScore": "100",
+				"ciltScore": "1000"
+			}
+		],
 		"text": [
 			{
 				"paragraph": "Lorem ipsum dolor sit amet",
