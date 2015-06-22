@@ -66,5 +66,6 @@ The communication protocol is written in JSON. At this moment it consists of thr
 
 * info: basic info for authentication
 * overall: overall analysis for the text
+* corpus: overall analysis for the complete corpus
 * text: content per paragraph and analysis for each paragraph
 
