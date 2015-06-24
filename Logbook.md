@@ -84,3 +84,17 @@
 19/06/2015 - 21/06/2015
 
 1. Experimentation with POS N-Gram analysis limitations
+
+22/06/2015
+
+1. Reached conclusion that POS tag analysis is inconclusive when differentiating the corpora we received
+
+23/06/2015
+
+1. Meeting with Academic Supervisor
+2. Work on visualizing data
+
+24/06/2015
+
+1. Continued work on final paper
+2. Continued work on visualizing data
