@@ -98,3 +98,11 @@
 
 1. Continued work on final paper
 2. Continued work on visualizing data
+
+25/06/2015
+
+1. Cleaning up code and files
+2. Commenting and documenting of code
+3. Created final presentation
+4. Ironed out a few bugs in the text editor
+5. Incorporated feedback of Draft into final version of paper
