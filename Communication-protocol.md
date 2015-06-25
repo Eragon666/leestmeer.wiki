@@ -47,6 +47,12 @@
 						"hint": "hint to display"
 					}				
 				],
+				"checks": [
+					"wordHighlights": "false",
+					"sentenceHighlights": "false",
+					"freqCommonWordsHighlights": "false",
+					"typeTokenFrequencyHighlights": "false"
+				],
 				"changed": "TRUE"
 			},
 			{
