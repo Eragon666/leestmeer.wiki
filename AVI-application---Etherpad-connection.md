@@ -1,4 +1,4 @@
-For the connection between the Python AVI application and Etherpad we use the library Autobahn ([autobahn.ws](autobahn.ws))
+For the connection between the Python application and Etherpad we use the library Autobahn ([autobahn.ws](autobahn.ws))
 
 More info about the communication protocol can be found in [[Communication protocol|Communication protocol]]
 
