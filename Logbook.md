@@ -88,16 +88,20 @@
 22/06/2015
 
 1. Reached conclusion that POS tag analysis is inconclusive when differentiating the corpora we received
+2. Cleaning code for text-editor
+3. Coloring of words in text-pad
 
 23/06/2015
 
 1. Meeting with Academic Supervisor
 2. Work on visualizing data
+3. Started on 'algorithm' for textual feedback in text editor
 
 24/06/2015
 
 1. Continued work on final paper
 2. Continued work on visualizing data
+3. Implemented textual feedback in sidebar
 
 25/06/2015
 
