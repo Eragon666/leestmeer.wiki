@@ -11,7 +11,7 @@ For our project we used some open-source libraries. We only tried to install it 
 * MongoDB (optional instructions available)
 
 **Python**
-* Python 2.7.6 or higher (preffered python 2.7.*)
+* Python 2.7.6 or higher (>3 may give problems so preferred python 2.7.*)
 * Autobahn (and dependencies)
 * Crossbar.io
 * jsonpickle (pip install jsonpickle) for json encode/decode
