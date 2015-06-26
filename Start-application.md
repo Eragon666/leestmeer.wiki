@@ -6,8 +6,6 @@
 1. Go to Site/
 2. 'bash etherpad-lite/bin/run.sh'
 
-Start MongoDB
-
 **Socket**
 
 First start crossbar:
