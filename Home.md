@@ -8,3 +8,5 @@ There are a few other wiki pages with more information about the different proto
 
 * Information about the communication protocol between the text-editor and the python application [[Communication protocol|Communication protocol]]
 * Information about the configuration protocol for the sidebar (at least for the 'Accordeon') [[Sidebar configuration|Sidebar accordeon config protocol]]
+
+The plugin files are located inside the folder 'Site/etherpad-lite/node_modules/ep_add_buttons'.
